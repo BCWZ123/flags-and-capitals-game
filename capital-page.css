@@ -1,0 +1,73 @@
+.container{
+    width:min(1000px,95vw);
+}
+
+#giveUpBtn{
+    margin:25px 0;
+}
+
+#capitalList{
+    margin-top:25px;
+    max-height:550px;
+    overflow-y:auto;
+    padding-right:10px;
+
+    display:flex;
+    flex-direction:column;
+    gap:15px;
+}
+
+#capitalList::-webkit-scrollbar{
+    width:8px;
+}
+
+#capitalList::-webkit-scrollbar-thumb{
+    background:rgba(255,255,255,.4);
+    border-radius:20px;
+}
+
+#capitalList .row{
+    display:grid;
+    grid-template-columns:220px 1fr;
+    gap:15px;
+    align-items:center;
+}
+
+#capitalList label{
+    color:white;
+    font-size:18px;
+    font-weight:500;
+    text-align:left;
+}
+
+#capitalList input{
+    width:100%;
+    padding:14px;
+    border:none;
+    border-radius:12px;
+    font-size:18px;
+    outline:none;
+}
+
+/* Answer-state feedback */
+#capitalList input.correct{
+    background:#7CFC7C;
+}
+
+#capitalList input.revealed{
+    background-color:#ffb3b3;
+}
+
+@media(max-width:700px){
+    h1{
+        font-size:34px;
+    }
+
+    #capitalList .row{
+        grid-template-columns:1fr;
+    }
+
+    #capitalList label{
+        text-align:center;
+    }
+}
