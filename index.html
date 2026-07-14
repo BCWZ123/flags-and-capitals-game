@@ -1,0 +1,266 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <title>Country Quiz</title>
+
+    <link rel="stylesheet" href="style.css">
+    <style>
+        
+        .region-select-wrapper{
+            position:relative;
+            width:100%;
+            margin:25px 0 10px;
+            text-align:left;
+        }
+
+        .region-select-wrapper label.field-label{
+            display:block;
+            color:white;
+            font-size:14px;
+            opacity:.85;
+            margin-bottom:8px;
+        }
+
+        .region-dropdown-btn{
+            width:100%;
+            margin:0;
+            padding:16px 20px;
+            font-size:17px;
+            display:flex;
+            justify-content:space-between;
+            align-items:center;
+        }
+
+        .region-dropdown-btn .arrow{
+            font-size:18px;
+            transition:transform .2s;
+        }
+
+        .region-dropdown-btn.open .arrow{
+            transform:rotate(180deg);
+        }
+
+        .region-dropdown{
+            position:absolute;
+            top:calc(100% + 8px);
+            left:0;
+            right:0;
+            z-index:10;
+
+            background:rgba(255,255,255,0.95);
+            border-radius:14px;
+            box-shadow:0 15px 35px rgba(0,0,0,.3);
+
+            padding:10px;
+
+            display:none;
+            flex-direction:column;
+            max-height:260px;
+            overflow-y:auto;
+        }
+
+        .region-dropdown.open{
+            display:flex;
+        }
+
+        .region-option{
+            display:flex;
+            align-items:center;
+            gap:12px;
+
+            padding:10px 12px;
+            border-radius:10px;
+
+            font-size:16px;
+            color:#333;
+            cursor:pointer;
+
+            transition:background .15s;
+        }
+
+        .region-option:hover{
+            background:rgba(53,92,125,0.1);
+        }
+
+        .region-option input[type="checkbox"]{
+            width:18px;
+            height:18px;
+            accent-color:#6C5B7B;
+            cursor:pointer;
+        }
+
+        .region-option.all-option{
+            font-weight:600;
+            border-bottom:1px solid rgba(0,0,0,.08);
+            margin-bottom:4px;
+            padding-bottom:12px;
+        }
+    </style>
+</head>
+
+<body>
+
+<div class="container">
+
+    <h1>🌍 Country Quiz</h1>
+
+    <div class="region-select-wrapper">
+
+        <label class="field-label" for="regionButton">Regions</label>
+
+        <button type="button" id="regionButton" class="region-dropdown-btn">
+            <span id="regionButtonLabel">All Countries</span>
+            <span class="arrow">▾</span>
+        </button>
+
+        <div id="regionDropdown" class="region-dropdown">
+
+            <label class="region-option all-option">
+                <input type="checkbox" id="regionAll" checked>
+                All Countries
+            </label>
+
+            <label class="region-option">
+                <input type="checkbox" class="region-checkbox" value="Africa">
+                Africa
+            </label>
+
+            <label class="region-option">
+                <input type="checkbox" class="region-checkbox" value="Asia">
+                Asia
+            </label>
+
+            <label class="region-option">
+                <input type="checkbox" class="region-checkbox" value="Europe">
+                Europe
+            </label>
+
+            <label class="region-option">
+                <input type="checkbox" class="region-checkbox" value="North America">
+                North America
+            </label>
+
+            <label class="region-option">
+                <input type="checkbox" class="region-checkbox" value="South America">
+                South America
+            </label>
+
+            <label class="region-option">
+                <input type="checkbox" class="region-checkbox" value="Oceania">
+                Oceania
+            </label>
+
+        </div>
+
+    </div>
+
+    <button id="startBtn">
+        Guess the Flags
+    </button>
+
+    <button id="startBtn2">
+        Guess the Capitals
+    </button>
+
+</div>
+
+<script>
+
+const regionButton = document.getElementById("regionButton");
+const regionDropdown = document.getElementById("regionDropdown");
+const regionButtonLabel = document.getElementById("regionButtonLabel");
+const regionAll = document.getElementById("regionAll");
+const regionCheckboxes = Array.from(
+    document.querySelectorAll(".region-checkbox")
+);
+
+// Open / close the dropdown
+regionButton.addEventListener("click", () => {
+    regionDropdown.classList.toggle("open");
+    regionButton.classList.toggle("open");
+});
+
+document.addEventListener("click", (e) => {
+    if (
+        !regionDropdown.contains(e.target) &&
+        !regionButton.contains(e.target)
+    ) {
+        regionDropdown.classList.remove("open");
+        regionButton.classList.remove("open");
+    }
+});
+
+// "All Countries" clears/overrides individual selections
+regionAll.addEventListener("change", () => {
+    if (regionAll.checked) {
+        regionCheckboxes.forEach(cb => (cb.checked = false));
+    }
+    updateButtonLabel();
+});
+
+// Picking any individual region turns "All" off
+regionCheckboxes.forEach(cb => {
+    cb.addEventListener("change", () => {
+        if (cb.checked) {
+            regionAll.checked = false;
+        }
+
+        // If nothing is left checked, fall back to "All"
+        const anyChecked = regionCheckboxes.some(c => c.checked);
+        if (!anyChecked) {
+            regionAll.checked = true;
+        }
+
+        updateButtonLabel();
+    });
+});
+
+function getSelectedRegions() {
+
+    if (regionAll.checked) {
+        return ["All"];
+    }
+
+    return regionCheckboxes
+        .filter(cb => cb.checked)
+        .map(cb => cb.value);
+
+}
+
+function updateButtonLabel() {
+
+    const selected = getSelectedRegions();
+
+    if (selected.includes("All")) {
+        regionButtonLabel.textContent = "All Countries";
+    } else if (selected.length === 1) {
+        regionButtonLabel.textContent = selected[0];
+    } else {
+        regionButtonLabel.textContent = selected.length + " regions selected";
+    }
+
+}
+
+function saveSelectedRegions() {
+    localStorage.setItem(
+        "selectedRegions",
+        JSON.stringify(getSelectedRegions())
+    );
+}
+
+document.getElementById("startBtn").addEventListener("click", () => {
+    saveSelectedRegions();
+    window.location.href = "guessflag.html";
+});
+
+document.getElementById("startBtn2").addEventListener("click", () => {
+    saveSelectedRegions();
+    window.location.href = "guesscapital.html";
+});
+
+</script>
+
+</body>
+</html>

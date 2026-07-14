@@ -1,0 +1,1178 @@
+[
+  {
+    "country": "Afghanistan",
+    "capital": "Kabul",
+    "flag": "afghanistan.png",
+    "region": "Asia"
+  },
+  {
+    "country": "Albania",
+    "capital": "Tirana",
+    "flag": "albania.png",
+    "region": "Europe"
+  },
+  {
+    "country": "Algeria",
+    "capital": "Algiers",
+    "flag": "algeria.png",
+    "region": "Africa"
+  },
+  {
+    "country": "Andorra",
+    "capital": "Andorra la Vella",
+    "flag": "andorra.png",
+    "region": "Europe"
+  },
+  {
+    "country": "Angola",
+    "capital": "Luanda",
+    "flag": "angola.png",
+    "region": "Africa"
+  },
+  {
+    "country": "Antigua and Barbuda",
+    "capital": "Saint John's",
+    "flag": "antigua and barbuda.png",
+    "region": "North America"
+  },
+  {
+    "country": "Argentina",
+    "capital": "Buenos Aires",
+    "flag": "argentina.png",
+    "region": "South America"
+  },
+  {
+    "country": "Armenia",
+    "capital": "Yerevan",
+    "flag": "armenia.png",
+    "region": "Europe"
+  },
+  {
+    "country": "Australia",
+    "capital": "Canberra",
+    "flag": "australia.png",
+    "region": "Oceania"
+  },
+  {
+    "country": "Austria",
+    "capital": "Vienna",
+    "flag": "austria.png",
+    "region": "Europe"
+  },
+  {
+    "country": "Azerbaijan",
+    "capital": "Baku",
+    "flag": "azerbaijan.png",
+    "region": "Asia"
+  },
+  {
+    "country": "Bahamas",
+    "capital": "Nassau",
+    "flag": "bahamas.png",
+    "region": "North America"
+  },
+  {
+    "country": "Bahrain",
+    "capital": "Manama",
+    "flag": "bahrain.png",
+    "region": "Asia"
+  },
+  {
+    "country": "Bangladesh",
+    "capital": "Dhaka",
+    "flag": "bangladesh.png",
+    "region": "Asia"
+  },
+  {
+    "country": "Barbados",
+    "capital": "Bridgetown",
+    "flag": "barbados.png",
+    "region": "North America"
+  },
+  {
+    "country": "Belarus",
+    "capital": "Minsk",
+    "flag": "belarus.png",
+    "region": "Europe"
+  },
+  {
+    "country": "Belgium",
+    "capital": "Brussels",
+    "flag": "belgium.png",
+    "region": "Europe"
+  },
+  {
+    "country": "Belize",
+    "capital": "Belmopan",
+    "flag": "belize.png",
+    "region": "North America"
+  },
+  {
+    "country": "Benin",
+    "capital": "Porto Novo",
+    "flag": "benin.png",
+    "region": "Africa"
+  },
+  {
+    "country": "Bhutan",
+    "capital": "Thimphu",
+    "flag": "bhutan.png",
+    "region": "Asia"
+  },
+  {
+    "country": "Bolivia",
+    "capital": "Sucre",
+    "flag": "bolivia.png",
+    "region": "South America"
+  },
+  {
+    "country": "Bosnia and Herzegovina",
+    "capital": "Sarajevo",
+    "flag": "bosnia and herzegovina.png",
+    "region": "Europe"
+  },
+  {
+    "country": "Botswana",
+    "capital": "Gaborone",
+    "flag": "botswana.png",
+    "region": "Africa"
+  },
+  {
+    "country": "Brazil",
+    "capital": "Brasilia",
+    "flag": "brazil.png",
+    "region": "South America"
+  },
+  {
+    "country": "Brunei",
+    "capital": "Bandar Seri Begawan",
+    "flag": "brunei.png",
+    "region": "Asia"
+  },
+  {
+    "country": "Bulgaria",
+    "capital": "Sofia",
+    "flag": "bulgaria.png",
+    "region": "Europe"
+  },
+  {
+    "country": "Burkina Faso",
+    "capital": "Ouagadougou",
+    "flag": "burkina faso.png",
+    "region": "Africa"
+  },
+  {
+    "country": "Burundi",
+    "capital": "Gitega",
+    "flag": "burundi.png",
+    "region": "Africa"
+  },
+  {
+    "country": "Cabo Verde",
+    "capital": "Praia",
+    "flag": "cape verde.png",
+    "region": "Africa"
+  },
+  {
+    "country": "Cambodia",
+    "capital": "Phnom Penh",
+    "flag": "cambodia.png",
+    "region": "Asia"
+  },
+  {
+    "country": "Cameroon",
+    "capital": "Yaounde",
+    "flag": "cameroon.png",
+    "region": "Africa"
+  },
+  {
+    "country": "Canada",
+    "capital": "Ottawa",
+    "flag": "canada.png",
+    "region": "North America"
+  },
+  {
+    "country": "Central African Republic",
+    "capital": "Bangui",
+    "flag": "car.png",
+    "region": "Africa"
+  },
+  {
+    "country": "Chad",
+    "capital": "N'Djamena",
+    "flag": "chad.png",
+    "region": "Africa"
+  },
+  {
+    "country": "Chile",
+    "capital": "Santiago",
+    "flag": "chile.png",
+    "region": "South America"
+  },
+  {
+    "country": "China",
+    "capital": "Beijing",
+    "flag": "china.png",
+    "region": "Asia"
+  },
+  {
+    "country": "Colombia",
+    "capital": "Bogota",
+    "flag": "colombia.png",
+    "region": "South America"
+  },
+  {
+    "country": "Comoros",
+    "capital": "Moroni",
+    "flag": "comoros.png",
+    "region": "Africa"
+  },
+  {
+    "country": "Congo",
+    "capital": "Brazzaville",
+    "flag": "congo.png",
+    "region": "Africa"
+  },
+  {
+    "country": "Costa Rica",
+    "capital": "San Jose",
+    "flag": "costa rica.png",
+    "region": "North America"
+  },
+  {
+    "country": "Croatia",
+    "capital": "Zagreb",
+    "flag": "croatia.png",
+    "region": "Europe"
+  },
+  {
+    "country": "Cuba",
+    "capital": "Havana",
+    "flag": "cuba.png",
+    "region": "North America"
+  },
+  {
+    "country": "Cyprus",
+    "capital": "Nicosia",
+    "flag": "cyprus.png",
+    "region": "Europe"
+  },
+  {
+    "country": "Czechia",
+    "capital": "Prague",
+    "flag": "czechia.png",
+    "region": "Europe"
+  },
+  {
+    "country": "Democratic Republic of the Congo",
+    "capital": "Kinshasa",
+    "flag": "drc.png",
+    "region": "Africa"
+  },
+  {
+    "country": "Denmark",
+    "capital": "Copenhagen",
+    "flag": "denmark.png",
+    "region": "Europe"
+  },
+  {
+    "country": "Djibouti",
+    "capital": "Djibouti",
+    "flag": "djibouti.png",
+    "region": "Africa"
+  },
+  {
+    "country": "Dominica",
+    "capital": "Roseau",
+    "flag": "dominica.png",
+    "region": "North America"
+  },
+  {
+    "country": "Dominican Republic",
+    "capital": "Santo Domingo",
+    "flag": "dominican republic.png",
+    "region": "North America"
+  },
+  {
+    "country": "Ecuador",
+    "capital": "Quito",
+    "flag": "ecuador.png",
+    "region": "South America"
+  },
+  {
+    "country": "Egypt",
+    "capital": "Cairo",
+    "flag": "egypt.png",
+    "region": "Africa"
+  },
+  {
+    "country": "El Salvador",
+    "capital": "San Salvador",
+    "flag": "el salvador.png",
+    "region": "North America"
+  },
+  {
+    "country": "Equatorial Guinea",
+    "capital": "Malabo",
+    "flag": "equatorial guinea.png",
+    "region": "Africa"
+  },
+  {
+    "country": "Eritrea",
+    "capital": "Asmara",
+    "flag": "eritrea.png",
+    "region": "Africa"
+  },
+  {
+    "country": "Estonia",
+    "capital": "Tallinn",
+    "flag": "estonia.png",
+    "region": "Europe"
+  },
+  {
+    "country": "Eswatini",
+    "capital": "Mbabane",
+    "flag": "eswatini.png",
+    "region": "Africa"
+  },
+  {
+    "country": "Ethiopia",
+    "capital": "Addis Ababa",
+    "flag": "ethiopia.png",
+    "region": "Africa"
+  },
+  {
+    "country": "Fiji",
+    "capital": "Suva",
+    "flag": "fiji.png",
+    "region": "Oceania"
+  },
+  {
+    "country": "Finland",
+    "capital": "Helsinki",
+    "flag": "finland.png",
+    "region": "Europe"
+  },
+  {
+    "country": "France",
+    "capital": "Paris",
+    "flag": "france.png",
+    "region": "Europe"
+  },
+  {
+    "country": "Gabon",
+    "capital": "Libreville",
+    "flag": "gabon.png",
+    "region": "Africa"
+  },
+  {
+    "country": "Gambia",
+    "capital": "Banjul",
+    "flag": "gambia.png",
+    "region": "Africa"
+  },
+  {
+    "country": "Georgia",
+    "capital": "Tbilisi",
+    "flag": "georgia.png",
+    "region": "Europe"
+  },
+  {
+    "country": "Germany",
+    "capital": "Berlin",
+    "flag": "germany.png",
+    "region": "Europe"
+  },
+  {
+    "country": "Ghana",
+    "capital": "Accra",
+    "flag": "ghana.png",
+    "region": "Africa"
+  },
+  {
+    "country": "Greece",
+    "capital": "Athens",
+    "flag": "greece.png",
+    "region": "Europe"
+  },
+  {
+    "country": "Grenada",
+    "capital": "Saint George's",
+    "flag": "grenada.png",
+    "region": "North America"
+  },
+  {
+    "country": "Guatemala",
+    "capital": "Guatemala City",
+    "flag": "guatemala.png",
+    "region": "North America"
+  },
+  {
+    "country": "Guinea",
+    "capital": "Conakry",
+    "flag": "guinea.png",
+    "region": "Africa"
+  },
+  {
+    "country": "Guinea Bissau",
+    "capital": "Bissau",
+    "flag": "guinea bissau.png",
+    "region": "Africa"
+  },
+  {
+    "country": "Guyana",
+    "capital": "Georgetown",
+    "flag": "guyana.png",
+    "region": "South America"
+  },
+  {
+    "country": "Haiti",
+    "capital": "Port au Prince",
+    "flag": "haiti.png",
+    "region": "North America"
+  },
+  {
+    "country": "Honduras",
+    "capital": "Tegucigalpa",
+    "flag": "honduras.png",
+    "region": "North America"
+  },
+  {
+    "country": "Hungary",
+    "capital": "Budapest",
+    "flag": "hungary.png",
+    "region": "Europe"
+  },
+  {
+    "country": "Iceland",
+    "capital": "Reykjavik",
+    "flag": "iceland.png",
+    "region": "Europe"
+  },
+  {
+    "country": "India",
+    "capital": "New Delhi",
+    "flag": "india.png",
+    "region": "Asia"
+  },
+  {
+    "country": "Indonesia",
+    "capital": "Nusantara",
+    "flag": "indonesia.png",
+    "region": "Asia"
+  },
+  {
+    "country": "Iran",
+    "capital": "Tehran",
+    "flag": "iran.png",
+    "region": "Asia"
+  },
+  {
+    "country": "Iraq",
+    "capital": "Baghdad",
+    "flag": "iraq.png",
+    "region": "Asia"
+  },
+  {
+    "country": "Ireland",
+    "capital": "Dublin",
+    "flag": "ireland.png",
+    "region": "Europe"
+  },
+  {
+    "country": "Israel",
+    "capital": "Jerusalem",
+    "flag": "israel.png",
+    "region": "Asia"
+  },
+  {
+    "country": "Italy",
+    "capital": "Rome",
+    "flag": "italy.png",
+    "region": "Europe"
+  },
+  {
+    "country": "Ivory Coast",
+    "capital": "Yamoussoukro",
+    "flag": "cote d ivoire.png",
+    "region": "Africa"
+  },
+  {
+    "country": "Jamaica",
+    "capital": "Kingston",
+    "flag": "jamaica.png",
+    "region": "North America"
+  },
+  {
+    "country": "Japan",
+    "capital": "Tokyo",
+    "flag": "japan.png",
+    "region": "Asia"
+  },
+  {
+    "country": "Jordan",
+    "capital": "Amman",
+    "flag": "jordan.png",
+    "region": "Asia"
+  },
+  {
+    "country": "Kazakhstan",
+    "capital": "Astana",
+    "flag": "kazakhstan.png",
+    "region": "Asia"
+  },
+  {
+    "country": "Kenya",
+    "capital": "Nairobi",
+    "flag": "kenya.png",
+    "region": "Africa"
+  },
+  {
+    "country": "Kiribati",
+    "capital": "Tarawa",
+    "flag": "kiribati.png",
+    "region": "Oceania"
+  },
+  {
+    "country": "Kuwait",
+    "capital": "Kuwait City",
+    "flag": "kuwait.png",
+    "region": "Asia"
+  },
+  {
+    "country": "Kyrgyzstan",
+    "capital": "Bishkek",
+    "flag": "kyrgyzstan.png",
+    "region": "Asia"
+  },
+  {
+    "country": "Laos",
+    "capital": "Vientiane",
+    "flag": "laos.png",
+    "region": "Asia"
+  },
+  {
+    "country": "Latvia",
+    "capital": "Riga",
+    "flag": "latvia.png",
+    "region": "Europe"
+  },
+  {
+    "country": "Lebanon",
+    "capital": "Beirut",
+    "flag": "lebanon.png",
+    "region": "Asia"
+  },
+  {
+    "country": "Lesotho",
+    "capital": "Maseru",
+    "flag": "lesotho.png",
+    "region": "Africa"
+  },
+  {
+    "country": "Liberia",
+    "capital": "Monrovia",
+    "flag": "liberia.png",
+    "region": "Africa"
+  },
+  {
+    "country": "Libya",
+    "capital": "Tripoli",
+    "flag": "libya.png",
+    "region": "Africa"
+  },
+  {
+    "country": "Liechtenstein",
+    "capital": "Vaduz",
+    "flag": "liechtenstein.png",
+    "region": "Europe"
+  },
+  {
+    "country": "Lithuania",
+    "capital": "Vilnius",
+    "flag": "lithuania.png",
+    "region": "Europe"
+  },
+  {
+    "country": "Luxembourg",
+    "capital": "Luxembourg",
+    "flag": "luxembourg.png",
+    "region": "Europe"
+  },
+  {
+    "country": "Madagascar",
+    "capital": "Antananarivo",
+    "flag": "madagascar.png",
+    "region": "Africa"
+  },
+  {
+    "country": "Malawi",
+    "capital": "Lilongwe",
+    "flag": "malawi.png",
+    "region": "Africa"
+  },
+  {
+    "country": "Malaysia",
+    "capital": "Kuala Lumpur",
+    "flag": "malaysia.png",
+    "region": "Asia"
+  },
+  {
+    "country": "Maldives",
+    "capital": "Male",
+    "flag": "maldives.png",
+    "region": "Asia"
+  },
+  {
+    "country": "Mali",
+    "capital": "Bamako",
+    "flag": "mali.png",
+    "region": "Africa"
+  },
+  {
+    "country": "Malta",
+    "capital": "Valletta",
+    "flag": "malta.png",
+    "region": "Europe"
+  },
+  {
+    "country": "Marshall Islands",
+    "capital": "Majuro",
+    "flag": "marshall islands.png",
+    "region": "Oceania"
+  },
+  {
+    "country": "Mauritania",
+    "capital": "Nouakchott",
+    "flag": "mauritania.png",
+    "region": "Africa"
+  },
+  {
+    "country": "Mauritius",
+    "capital": "Port Louis",
+    "flag": "mauritius.png",
+    "region": "Africa"
+  },
+  {
+    "country": "Mexico",
+    "capital": "Mexico City",
+    "flag": "mexico.png",
+    "region": "North America"
+  },
+  {
+    "country": "Micronesia",
+    "capital": "Palikir",
+    "flag": "micronesia.png",
+    "region": "Oceania"
+  },
+  {
+    "country": "Moldova",
+    "capital": "Chisinau",
+    "flag": "moldova.png",
+    "region": "Europe"
+  },
+  {
+    "country": "Monaco",
+    "capital": "Monaco",
+    "flag": "monaco.png",
+    "region": "Europe"
+  },
+  {
+    "country": "Mongolia",
+    "capital": "Ulaanbaatar",
+    "flag": "mongolia.png",
+    "region": "Asia"
+  },
+  {
+    "country": "Montenegro",
+    "capital": "Podgorica",
+    "flag": "montenegro.png",
+    "region": "Europe"
+  },
+  {
+    "country": "Morocco",
+    "capital": "Rabat",
+    "flag": "morocco.png",
+    "region": "Africa"
+  },
+  {
+    "country": "Mozambique",
+    "capital": "Maputo",
+    "flag": "mozambique.png",
+    "region": "Africa"
+  },
+  {
+    "country": "Myanmar",
+    "capital": "Naypyidaw",
+    "flag": "myanmar.png",
+    "region": "Asia"
+  },
+  {
+    "country": "Namibia",
+    "capital": "Windhoek",
+    "flag": "namibia.png",
+    "region": "Africa"
+  },
+  {
+    "country": "Nauru",
+    "capital": "Yaren",
+    "flag": "nauru.png",
+    "region": "Oceania"
+  },
+  {
+    "country": "Nepal",
+    "capital": "Kathmandu",
+    "flag": "nepal.png",
+    "region": "Asia"
+  },
+  {
+    "country": "Netherlands",
+    "capital": "Amsterdam",
+    "flag": "netherlands.png",
+    "region": "Europe"
+  },
+  {
+    "country": "New Zealand",
+    "capital": "Wellington",
+    "flag": "new zealand.png",
+    "region": "Oceania"
+  },
+  {
+    "country": "Nicaragua",
+    "capital": "Managua",
+    "flag": "nicaragua.png",
+    "region": "North America"
+  },
+  {
+    "country": "Niger",
+    "capital": "Niamey",
+    "flag": "niger.png",
+    "region": "Africa"
+  },
+  {
+    "country": "Nigeria",
+    "capital": "Abuja",
+    "flag": "nigeria.png",
+    "region": "Africa"
+  },
+  {
+    "country": "North Korea",
+    "capital": "Pyongyang",
+    "flag": "north korea.png",
+    "region": "Asia"
+  },
+  {
+    "country": "North Macedonia",
+    "capital": "Skopje",
+    "flag": "macedonia.png",
+    "region": "Europe"
+  },
+  {
+    "country": "Norway",
+    "capital": "Oslo",
+    "flag": "norway.png",
+    "region": "Europe"
+  },
+  {
+    "country": "Oman",
+    "capital": "Muscat",
+    "flag": "oman.png",
+    "region": "Asia"
+  },
+  {
+    "country": "Pakistan",
+    "capital": "Islamabad",
+    "flag": "pakistan.png",
+    "region": "Asia"
+  },
+  {
+    "country": "Palau",
+    "capital": "Ngerulmud",
+    "flag": "palau.png",
+    "region": "Oceania"
+  },
+  {
+    "country": "Palestine",
+    "capital": "Jerusalem",
+    "flag": "palestine.png",
+    "region": "Asia"
+  },
+  {
+    "country": "Panama",
+    "capital": "Panama City",
+    "flag": "panama.png",
+    "region": "North America"
+  },
+  {
+    "country": "Papua New Guinea",
+    "capital": "Port Moresby",
+    "flag": "papua new guinea.png",
+    "region": "Oceania"
+  },
+  {
+    "country": "Paraguay",
+    "capital": "Asuncion",
+    "flag": "paraguay.png",
+    "region": "South America"
+  },
+  {
+    "country": "Peru",
+    "capital": "Lima",
+    "flag": "peru.png",
+    "region": "South America"
+  },
+  {
+    "country": "Philippines",
+    "capital": "Manila",
+    "flag": "philippines.png",
+    "region": "Asia"
+  },
+  {
+    "country": "Poland",
+    "capital": "Warsaw",
+    "flag": "poland.png",
+    "region": "Europe"
+  },
+  {
+    "country": "Portugal",
+    "capital": "Lisbon",
+    "flag": "portugal.png",
+    "region": "Europe"
+  },
+  {
+    "country": "Qatar",
+    "capital": "Doha",
+    "flag": "qatar.png",
+    "region": "Asia"
+  },
+  {
+    "country": "Romania",
+    "capital": "Bucharest",
+    "flag": "romania.png",
+    "region": "Europe"
+  },
+  {
+    "country": "Russia",
+    "capital": "Moscow",
+    "flag": "russia.png",
+    "region": "Europe"
+  },
+  {
+    "country": "Rwanda",
+    "capital": "Kigali",
+    "flag": "rwanda.png",
+    "region": "Africa"
+  },
+  {
+    "country": "Saint Kitts and Nevis",
+    "capital": "Basseterre",
+    "flag": "saint kitts and nevis.png",
+    "region": "North America"
+  },
+  {
+    "country": "Saint Lucia",
+    "capital": "Castries",
+    "flag": "saint lucia.png",
+    "region": "North America"
+  },
+  {
+    "country": "Saint Vincent and the Grenadines",
+    "capital": "Kingstown",
+    "flag": "saint vincent and the grenadines.png",
+    "region": "North America"
+  },
+  {
+    "country": "Samoa",
+    "capital": "Apia",
+    "flag": "samoa.png",
+    "region": "Oceania"
+  },
+  {
+    "country": "San Marino",
+    "capital": "San Marino",
+    "flag": "san marino.png",
+    "region": "Europe"
+  },
+  {
+    "country": "Sao Tome and Principe",
+    "capital": "Sao Tome",
+    "flag": "sao tome and principe.png",
+    "region": "Africa"
+  },
+  {
+    "country": "Saudi Arabia",
+    "capital": "Riyadh",
+    "flag": "saudi arabia.png",
+    "region": "Asia"
+  },
+  {
+    "country": "Senegal",
+    "capital": "Dakar",
+    "flag": "senegal.png",
+    "region": "Africa"
+  },
+  {
+    "country": "Serbia",
+    "capital": "Belgrade",
+    "flag": "serbia.png",
+    "region": "Europe"
+  },
+  {
+    "country": "Seychelles",
+    "capital": "Victoria",
+    "flag": "seychelles.png",
+    "region": "Africa"
+  },
+  {
+    "country": "Sierra Leone",
+    "capital": "Freetown",
+    "flag": "sierra leone.png",
+    "region": "Africa"
+  },
+  {
+    "country": "Singapore",
+    "capital": "Singapore",
+    "flag": "singapore.png",
+    "region": "Asia"
+  },
+  {
+    "country": "Slovakia",
+    "capital": "Bratislava",
+    "flag": "slovakia.png",
+    "region": "Europe"
+  },
+  {
+    "country": "Slovenia",
+    "capital": "Ljubljana",
+    "flag": "slovenia.png",
+    "region": "Europe"
+  },
+  {
+    "country": "Solomon Islands",
+    "capital": "Honiara",
+    "flag": "solomon islands.png",
+    "region": "Oceania"
+  },
+  {
+    "country": "Somalia",
+    "capital": "Mogadishu",
+    "flag": "somalia.png",
+    "region": "Africa"
+  },
+  {
+    "country": "South Africa",
+    "capital": "Pretoria",
+    "flag": "south africa.png",
+    "region": "Africa"
+  },
+  {
+    "country": "South Korea",
+    "capital": "Seoul",
+    "flag": "south korea.png",
+    "region": "Asia"
+  },
+  {
+    "country": "South Sudan",
+    "capital": "Juba",
+    "flag": "south sudan.png",
+    "region": "Africa"
+  },
+  {
+    "country": "Spain",
+    "capital": "Madrid",
+    "flag": "spain.png",
+    "region": "Europe"
+  },
+  {
+    "country": "Sri Lanka",
+    "capital": "Sri Jayawardenepura Kotte",
+    "flag": "sri lanka.png",
+    "region": "Asia"
+  },
+  {
+    "country": "Sudan",
+    "capital": "Khartoum",
+    "flag": "sudan.png",
+    "region": "Africa"
+  },
+  {
+    "country": "Suriname",
+    "capital": "Paramaribo",
+    "flag": "suriname.png",
+    "region": "South America"
+  },
+  {
+    "country": "Sweden",
+    "capital": "Stockholm",
+    "flag": "sweden.png",
+    "region": "Europe"
+  },
+  {
+    "country": "Switzerland",
+    "capital": "Bern",
+    "flag": "switzerland.png",
+    "region": "Europe"
+  },
+  {
+    "country": "Syria",
+    "capital": "Damascus",
+    "flag": "syria.png",
+    "region": "Asia"
+  },
+  {
+    "country": "Taiwan",
+    "capital": "Taipei",
+    "flag": "taiwan.png",
+    "region": "Asia"
+  },
+  {
+    "country": "Tajikistan",
+    "capital": "Dushanbe",
+    "flag": "tajikistan.png",
+    "region": "Asia"
+  },
+  {
+    "country": "Tanzania",
+    "capital": "Dodoma",
+    "flag": "tanzania.png",
+    "region": "Africa"
+  },
+  {
+    "country": "Thailand",
+    "capital": "Bangkok",
+    "flag": "thailand.png",
+    "region": "Asia"
+  },
+  {
+    "country": "Timor Leste",
+    "capital": "Dili",
+    "flag": "timor leste.png",
+    "region": "Asia"
+  },
+  {
+    "country": "Togo",
+    "capital": "Lome",
+    "flag": "togo.png",
+    "region": "Africa"
+  },
+  {
+    "country": "Tonga",
+    "capital": "Nuku'alofa",
+    "flag": "tonga.png",
+    "region": "Oceania"
+  },
+  {
+    "country": "Trinidad and Tobago",
+    "capital": "Port of Spain",
+    "flag": "trinidad.png",
+    "region": "North America"
+  },
+  {
+    "country": "Tunisia",
+    "capital": "Tunis",
+    "flag": "tunisia.png",
+    "region": "Africa"
+  },
+  {
+    "country": "Turkey",
+    "capital": "Ankara",
+    "flag": "turkey.png",
+    "region": "Europe"
+  },
+  {
+    "country": "Turkmenistan",
+    "capital": "Ashgabat",
+    "flag": "turkmenistan.png",
+    "region": "Asia"
+  },
+  {
+    "country": "Tuvalu",
+    "capital": "Funafuti",
+    "flag": "tuvalu.png",
+    "region": "Oceania"
+  },
+  {
+    "country": "Uganda",
+    "capital": "Kampala",
+    "flag": "uganda.png",
+    "region": "Africa"
+  },
+  {
+    "country": "Ukraine",
+    "capital": "Kyiv",
+    "flag": "ukraine.png",
+    "region": "Europe"
+  },
+  {
+    "country": "United Arab Emirates",
+    "capital": "Abu Dhabi",
+    "flag": "uae.png",
+    "region": "Asia"
+  },
+  {
+    "country": "United Kingdom",
+    "capital": "London",
+    "flag": "uk.png",
+    "region": "Europe"
+  },
+  {
+    "country": "United States",
+    "capital": "Washington, D.C.",
+    "flag": "usa.png",
+    "region": "North America"
+  },
+  {
+    "country": "Uruguay",
+    "capital": "Montevideo",
+    "flag": "uruguay.png",
+    "region": "South America"
+  },
+  {
+    "country": "Uzbekistan",
+    "capital": "Tashkent",
+    "flag": "uzbekistan.png",
+    "region": "Asia"
+  },
+  {
+    "country": "Vanuatu",
+    "capital": "Port Vila",
+    "flag": "vanuatu.png",
+    "region": "Oceania"
+  },
+  {
+    "country": "Vatican City",
+    "capital": "Vatican City",
+    "flag": "vatican city.png",
+    "region": "Europe"
+  },
+  {
+    "country": "Venezuela",
+    "capital": "Caracas",
+    "flag": "venezuela.png",
+    "region": "South America"
+  },
+  {
+    "country": "Vietnam",
+    "capital": "Hanoi",
+    "flag": "vietnam.png",
+    "region": "Asia"
+  },
+  {
+    "country": "Yemen",
+    "capital": "Sanaa",
+    "flag": "yemen.png",
+    "region": "Asia"
+  },
+  {
+    "country": "Zambia",
+    "capital": "Lusaka",
+    "flag": "zambia.png",
+    "region": "Africa"
+  },
+  {
+    "country": "Zimbabwe",
+    "capital": "Harare",
+    "flag": "zimbabwe.png",
+    "region": "Africa"
+  }
+]
